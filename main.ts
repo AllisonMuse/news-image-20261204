@@ -1,77 +1,59 @@
-// Entry point for the 4 December 2026 world-news image.
+// Hand-in for the 4 December 2026 world-news image (v2).
 //
-// Makes sure entry.png is a real PNG inside the competition limits, then
-// drops a copy into the directory named by MAKEFUN_OUTPUT_DIR.
-// Node 22 or newer, standard library only — no dependencies, no network.
+// Checks that entry.png is a real PNG inside the competition limits,
+// then copies it into $MAKEFUN_OUTPUT_DIR as entry.png (mode 0644).
+// Node 22+, standard library only. No network, no randomness.
 
-import * as fs from "node:fs";
-import * as path from "node:path";
+import { chmodSync, copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
+import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const BYTES_PER_MIB = 1024 * 1024;
-const MAX_FILE_BYTES = BYTES_PER_MIB;
-const MAX_SIDE_PIXELS = 1024;
-// A PNG always starts with these eight bytes.
-const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
-// The shortest file that can still carry a full IHDR chunk.
-const IHDR_MIN_LENGTH = 33;
+const MAX_BYTES = 1024 * 1024; // 1 MiB
+const MAX_SIDE = 1024; // pixels
+const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 
-function abort(reason: string): never {
-  console.error(`entry check failed: ${reason}`);
-  const code = 1;
-  process.exit(code);
+function fail(message: string): never {
+  console.error(`entry check failed: ${message}`);
+  process.exit(1);
 }
 
-function scriptDir(): string {
-  return path.dirname(fileURLToPath(import.meta.url));
-}
-
-// Check the PNG signature and read the dimensions out of the IHDR chunk
-// (width and height are big-endian uint32 values at offsets 16 and 20).
-function readPngDimensions(bytes: Buffer): { width: number; height: number } {
-  if (bytes.length < IHDR_MIN_LENGTH) {
-    abort("entry.png is too short to be a PNG file");
+function pngSize(bytes: Buffer): { width: number; height: number } {
+  // A PNG needs at least its 8-byte magic plus the 25-byte IHDR chunk.
+  if (bytes.length < 33) fail("entry.png is too short to be a PNG file");
+  if (!bytes.subarray(0, 8).equals(PNG_MAGIC)) {
+    fail("entry.png does not start with the PNG magic bytes");
   }
-  for (let i = 0; i < PNG_SIGNATURE.length; i++) {
-    if (bytes[i] !== PNG_SIGNATURE[i]) {
-      abort("entry.png does not start with the PNG signature");
-    }
-  }
+  // IHDR stores width and height as big-endian uint32 at offsets 16, 20.
   const width = bytes.readUInt32BE(16);
   const height = bytes.readUInt32BE(20);
-  if (width > MAX_SIDE_PIXELS || height > MAX_SIDE_PIXELS) {
-    abort(
-      `entry.png is ${width} by ${height} pixels, over the 1024x1024 limit`,
-    );
+  if (width === 0 || height === 0) fail("entry.png has a zero dimension");
+  if (width > MAX_SIDE || height > MAX_SIDE) {
+    fail(`entry.png is ${width}x${height}, over the 1024x1024 limit`);
   }
   return { width, height };
 }
 
-const targetDir = process.env.MAKEFUN_OUTPUT_DIR;
-if (!targetDir) {
-  abort("MAKEFUN_OUTPUT_DIR is not set");
-}
+const outDir = process.env.MAKEFUN_OUTPUT_DIR;
+if (!outDir) fail("MAKEFUN_OUTPUT_DIR is not set");
 
-const sourcePath = path.join(scriptDir(), "entry.png");
+const here = dirname(fileURLToPath(import.meta.url));
+const source = join(here, "entry.png");
+
 let png: Buffer;
 try {
-  png = fs.readFileSync(sourcePath);
-} catch (err) {
-  abort(`cannot read ${sourcePath}: ${(err as Error).message}`);
+  png = readFileSync(source);
+} catch (error) {
+  fail(`cannot read ${source}: ${(error as Error).message}`);
 }
-
-if (png.length > MAX_FILE_BYTES) {
-  abort(`entry.png is ${png.length} bytes, over the 1 MiB limit`);
+if (png.length > MAX_BYTES) {
+  fail(`entry.png is ${png.length} bytes, over the 1 MiB limit`);
 }
+const { width, height } = pngSize(png);
 
-const { width, height } = readPngDimensions(png);
+mkdirSync(outDir, { recursive: true });
+const target = join(outDir, "entry.png");
+copyFileSync(source, target);
+chmodSync(target, 0o644);
 
-fs.mkdirSync(targetDir, { recursive: true });
-const targetPath = path.join(targetDir, "entry.png");
-fs.copyFileSync(sourcePath, targetPath);
-fs.chmodSync(targetPath, 0o644);
-
-const written = fs.statSync(targetPath);
-console.log(
-  `ok: entry.png ${width}x${height}, ${written.size} bytes -> ${targetPath}`,
-);
+const copied = statSync(target);
+console.log(`ok: entry.png ${width}x${height}, ${copied.size} bytes -> ${target}`);

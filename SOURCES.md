@@ -1,8 +1,11 @@
-# SOURCES — The World in One Day, Friday 4 December 2026
+# SOURCES — The World in One Day, Friday 4 December 2026 (v2)
 
-Every story below is dated **4 December 2026 on its cited source page**.
-Where the underlying event happened on Thursday 3 December but was
-published as Dec 4 news, that is stated in the Date evidence line.
+v2 keeps **30 stories**, cut from v1's 40 verified Dec 4 stories to the
+strongest consensus set. Every story below is dated **4 December 2026
+on its cited source page**. Where the underlying event happened on
+Thursday 3 December but was published as Dec 4 news, that is stated in
+the Date evidence line. Story numbers are v1's original numbers, so
+the page, the timeline and this file all agree.
 
 Tags: **OFFICIAL** = official announcement / confirmed by authorities.
 **REPORT** = reported by a reputable outlet. **CLAIM** = unverified claim.
@@ -25,22 +28,12 @@ Tags: **OFFICIAL** = official announcement / confirmed by authorities.
 - URL: https://bbcbreakingnews.pages.dev/news/world
 - Date evidence: BBC World page crawled 2026-12-04T00:17Z, listing it as "2 hrs ago".
 
-### 4. World's largest wildlife crossing opens in California — REPORT
-- Source: BBC News
-- URL: https://bbcbreakingnews.pages.dev/news/world
-- Date evidence: BBC World page crawled 2026-12-04T00:17Z, listing "Watch: World's largest wildlife crossing opens in California" as "4 hrs ago".
-
 ## Latin America
 
 ### 5. Colombia: all hostages freed, one gunman killed in Cartagena siege — OFFICIAL
 - Source: New York Editorial, Latin America section; background: WH News
 - URLs: https://www.thenyeditorial.com/section/latin-america/ ; https://wh.news/world/americas
 - Date evidence: NY Editorial Latin America page lists "Colombian leader claims all hostages freed, one gunman killed in supermarket siege" among its latest items (crawled 4 Dec). The siege itself was 25 Nov (WH News image dated 2026/11/25); this is the Dec 4 resolution.
-
-### 6. Two explosive attacks on toll plazas in Palmira and Chachagüí — REPORT
-- Source: News World, Colombia
-- URL: https://www.news-world.net/c/CO
-- Date evidence: Listing dated "2026-12-04": "Two Explosive Attacks on Toll Plazas Occurred in Palmira and Chachagüí ... on December 2 and December 3, 2026".
 
 ### 7. Mexico criticizes DEA over fentanyl leaks — REPORT
 - Source: New York Editorial, Latin America section
@@ -59,25 +52,10 @@ Tags: **OFFICIAL** = official announcement / confirmed by authorities.
 - URLs: https://bbcbreakingnews.pages.dev/news/world ; https://www.reuters.com/markets/econ-world/ais-reality-check-2026-12-03/
 - Date evidence: BBC World page crawled 2026-12-04T00:17Z, listing "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv" as "2 hrs ago". Reuters headline ("Russian strike on Kyiv shopping mall kills four") dated 2026-12-03.
 
-### 10. Over 900 drones launched vs Russia — REPORT
-- Source: Agence France-Presse via The Manila Times (World page, dated December 4, 2026)
-- URL: https://www.manilatimes.net/world
-- Date evidence: Manila Times World page lists it "By Agence France-Presse - December 4, 2026".
-
-### 11. 'Threat of Ukraine war spilling over growing' — REPORT
-- Source: Agence France-Presse via The Manila Times (World page, dated December 4, 2026)
-- URL: https://www.manilatimes.net/world
-- Date evidence: Manila Times World page lists it "By Agence France-Presse - December 4, 2026".
-
 ### 12. EU regulator urges Meta to overhaul handling of scam ads — OFFICIAL
 - Source: The Manila Times (World page, dated December 4, 2026)
 - URL: https://www.manilatimes.net/world
 - Date evidence: Manila Times World page lists it "December 4, 2026".
-
-### 13. Russia makes big deal over fake Burnham-Macron call — REPORT
-- Source: BBC News
-- URL: https://bbcbreakingnews.pages.dev/news/world
-- Date evidence: BBC World page crawled 2026-12-04T00:17Z, listing it as "5 hrs ago".
 
 ## United Kingdom
 
@@ -135,22 +113,12 @@ Tags: **OFFICIAL** = official announcement / confirmed by authorities.
 - URL: https://bbcbreakingnews.pages.dev/news/world
 - Date evidence: BBC World page crawled 2026-12-04T00:17Z; "What we know about the Senegal migrant boat tragedy" listed as "8 hrs ago".
 
-### 24. Malawi motorists spend days in queues as shortages drive up prices — REPORT
-- Source: BBC News
-- URL: https://bbcbreakingnews.pages.dev/news/world
-- Date evidence: BBC World page crawled 2026-12-04T00:17Z, listing it as "24 hrs ago".
-
-### 25. UN warns of growing famine concerns in the African Horn — REPORT
-- Source: Inovatif news roundup
-- URL: https://www.inovatif.eu/news/ie6b270
-- Date evidence: Roundup headed "12:14 AM, Fri December 4" and "Published: 2026-12-03T23:14:20Z".
-
 ## South Asia
 
 ### 26. Parliament passes three delimitation-linked women's reservation bills — OFFICIAL
 - Source: Mathrubhumi English; Jagran Josh; BBC News
 - URLs: https://english.mathrubhumi.com/education/school-assembly-headlines-4-december-2026-national-world-news-alvf27ex ; https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-4-2026-cat-score-wbbl-sugarcane-price-and-other-news-1800020111-1 ; https://bbcbreakingnews.pages.dev/news/world
-- Date evidence: Mathrubhumi "School Assembly Headlines (04.12.2026)", last updated 03 Dec 2026, 09:31 pm IST; Jagran Josh "School Assembly News Top Headlines December 4, 2026". Rajya Sabha vote was 3 Dec (177-65); Lok Sabha passed the bills 1 Dec (Dec 3 entry #26 covered the Lok Sabha vote — this is the completed passage through both Houses).
+- Date evidence: Mathrubhumi "School Assembly Headlines (04.12.2026)", last updated 03 Dec 2026, 09:31 pm IST; Jagran Josh "School Assembly News Top Headlines December 4, 2026". Rajya Sabha vote was 3 Dec (177-65); Lok Sabha passed the bills 1 Dec.
 
 ### 27. Nepal declares 3,915 missing in floods dead — OFFICIAL
 - Source: Mathrubhumi English; Borneo Bulletin
@@ -196,16 +164,6 @@ Tags: **OFFICIAL** = official announcement / confirmed by authorities.
 - URLs: https://www.manilatimes.net/world ; https://borneobulletin.com.bn/category/southeast/
 - Date evidence: Manila Times World page lists it "By Agence France-Presse - December 4, 2026"; Borneo Bulletin SE Asia section, Friday December 4, 2026.
 
-### 35. Singapore PM Lawrence Wong visits Ipoh for leaders' retreat — OFFICIAL
-- Source: News World, SE Asia & Oceania
-- URL: https://www.news-world.net/r/se_asia_oceania
-- Date evidence: Listing dated "2026-12-04": "Singapore Prime Minister Lawrence Wong visits Ipoh for 13th Malaysia-Singapore Leaders' Retreat".
-
-### 36. Three teachers arrested over Malaysia SPM exam leak — OFFICIAL
-- Source: News World, SE Asia & Oceania; Borneo Bulletin SE Asia
-- URLs: https://www.news-world.net/r/se_asia_oceania ; https://borneobulletin.com.bn/category/southeast/
-- Date evidence: News World listing dated "2026-12-04": "Three teachers arrested after 2026 Sijil Pelajaran Malaysia exam leak ... affects 420,828 candidates".
-
 ### 37. Gunman kills pregnant woman, wounds child in Thai mall shooting — REPORT
 - Source: Borneo Bulletin SE Asia
 - URL: https://borneobulletin.com.bn/category/southeast/
@@ -223,10 +181,21 @@ Tags: **OFFICIAL** = official announcement / confirmed by authorities.
 - URL: https://bbcbreakingnews.pages.dev/news/world
 - Date evidence: BBC World page crawled 2026-12-04T00:17Z, listing "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'" as "1 hr ago".
 
-### 40. NZ National Infrastructure Funding removes 41 hidden gambling links — OFFICIAL
-- Source: News World, SE Asia & Oceania
-- URL: https://www.news-world.net/r/se_asia_oceania
-- Date evidence: Listing dated "2026-12-04": "National Infrastructure Funding removed 41 hidden gambling links from website after security alert".
+## CUT FOR SPACE — verified Dec 4 stories, dropped for the tighter v2
+
+These 10 were in v1's 40, are verified 4 December 2026 stories, and were
+cut only to make v2 tighter (30 stories, like the leaders' 26–31):
+
+- **4. World's largest wildlife crossing opens in California** — BBC, crawled 4 Dec ("4 hrs ago").
+- **6. Two explosive attacks on toll plazas in Palmira and Chachagüí** — News World Colombia, listing dated "2026-12-04".
+- **10. Over 900 drones launched vs Russia** — AFP via Manila Times, "December 4, 2026".
+- **11. 'Threat of Ukraine war spilling over growing'** — AFP via Manila Times, "December 4, 2026".
+- **13. Russia makes big deal over fake Burnham-Macron call** — BBC, crawled 4 Dec ("5 hrs ago").
+- **24. Malawi motorists spend days in queues as shortages drive up prices** — BBC, crawled 4 Dec ("24 hrs ago").
+- **25. UN warns of growing famine concerns in the African Horn** — Inovatif roundup headed "12:14 AM, Fri December 4".
+- **35. Singapore PM Lawrence Wong visits Ipoh for leaders' retreat** — News World, listing dated "2026-12-04".
+- **36. Three teachers arrested over Malaysia SPM exam leak** — News World, listing dated "2026-12-04".
+- **40. NZ National Infrastructure Funding removes 41 hidden gambling links** — News World, listing dated "2026-12-04".
 
 ## DATE CHECK — excluded on purpose
 
